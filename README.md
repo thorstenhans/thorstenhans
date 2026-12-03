@@ -12,12 +12,12 @@ Get it on [Amazon](https://www.amazon.com/dp/B0HNSDWXHT) (paperback and Kindle) 
 
 ## ✍️ Latest from [my blog](https://thorsten-hans.com)
 
-- [How to Convert a String to a Number in Rust](https://thorsten-hans.com/rust-convert-a-string-to-a-number/) · today
-- [How to Compile Rust to WebAssembly and Run It with Wasmtime](https://thorsten-hans.com/rust-compile-to-webassembly-and-run-it-with-wasmtime/) · 4 days ago
-- [Akamai Functions Is GA - Deploy a Spin 4 App with spin aka](https://thorsten-hans.com/akamai-functions-spin-4-spin-aka-deploy/) · 8 days ago
-- [Cargo Dependency Cooldowns in Rust 1.100: Setup Guide](https://thorsten-hans.com/cargo-dependency-cooldowns-in-rust-1-100/) · 11 days ago
-- [How to Allow Network Access in Wasmtime (WASI Sockets)](https://thorsten-hans.com/allow-network-access-in-wasmtime/) · 22 days ago
-- [How to Read Secrets from OpenBao or Vault in a Rust Wasm App](https://thorsten-hans.com/read-secrets-from-openbao-or-vault-in-a-rust-wasm-app/) · 26 days ago
+- [How to Convert a String to a Number in Rust](https://thorsten-hans.com/rust-convert-a-string-to-a-number/) · 1 day ago
+- [How to Compile Rust to WebAssembly and Run It with Wasmtime](https://thorsten-hans.com/rust-compile-to-webassembly-and-run-it-with-wasmtime/) · 5 days ago
+- [Akamai Functions Is GA - Deploy a Spin 4 App with spin aka](https://thorsten-hans.com/akamai-functions-spin-4-spin-aka-deploy/) · 9 days ago
+- [Cargo Dependency Cooldowns in Rust 1.100: Setup Guide](https://thorsten-hans.com/cargo-dependency-cooldowns-in-rust-1-100/) · 12 days ago
+- [How to Allow Network Access in Wasmtime (WASI Sockets)](https://thorsten-hans.com/allow-network-access-in-wasmtime/) · 23 days ago
+- [How to Read Secrets from OpenBao or Vault in a Rust Wasm App](https://thorsten-hans.com/read-secrets-from-openbao-or-vault-in-a-rust-wasm-app/) · 27 days ago
 - [My WebAssembly & Spin Book is Now on Amazon](https://thorsten-hans.com/webassembly-and-spin-book-now-on-amazon/) · 1 month ago
 - [Out Now: Building Serverless Applications with WebAssembly & Spin](https://thorsten-hans.com/building-serverless-apps-with-wasm-and-spin-released/) · 1 month ago
 - [Book Progress & Illustrations](https://thorsten-hans.com/book-progress-and-illustrations/) · 2 months ago
@@ -42,4 +42,4 @@ If my posts or open source work help you, consider sponsoring. It keeps the cont
 
 [![Sponsor Thorsten](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/thorstenhans)
 
-<sub>Last updated: Wed, 02 Dec 2026</sub>
+<sub>Last updated: Thu, 03 Dec 2026</sub>
