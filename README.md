@@ -12,14 +12,14 @@ Get it on [Amazon](https://www.amazon.com/dp/B0HNSDWXHT) (paperback and Kindle) 
 
 ## ✍️ Latest from [my blog](https://thorsten-hans.com)
 
-- [We're All Holding MCP Wrong: Two Tools Beat 200 (in Rust)](https://thorsten-hans.com/mcp-search-and-execute-in-rust/) · today
-- [Putting a Spin Gateway in Front of NVIDIA NIM](https://thorsten-hans.com/spin-gateway-in-front-of-nvidia-nim/) · 6 days ago
-- [How to Build CLIs in Rust with clap](https://thorsten-hans.com/build-clis-in-rust-with-clap/) · 8 days ago
-- [How to Add Structured Logging in Rust](https://thorsten-hans.com/rust-add-structured-logging-with-tracing/) · 11 days ago
-- [Rust: Convert a String to a Number (parse, i32, u32, f64)](https://thorsten-hans.com/rust-convert-a-string-to-a-number/) · 14 days ago
-- [How to Compile Rust to WebAssembly and Run It with Wasmtime](https://thorsten-hans.com/rust-compile-to-webassembly-and-run-it-with-wasmtime/) · 18 days ago
-- [Akamai Functions Is GA - Deploy a Spin 4 App with spin aka](https://thorsten-hans.com/akamai-functions-spin-4-spin-aka-deploy/) · 22 days ago
-- [Cargo Dependency Cooldowns in Rust 1.100: Setup Guide](https://thorsten-hans.com/cargo-dependency-cooldowns-in-rust-1-100/) · 25 days ago
+- [We're All Holding MCP Wrong: Two Tools Beat 200 (in Rust)](https://thorsten-hans.com/mcp-search-and-execute-in-rust/) · 1 day ago
+- [Putting a Spin Gateway in Front of NVIDIA NIM](https://thorsten-hans.com/spin-gateway-in-front-of-nvidia-nim/) · 7 days ago
+- [How to Build CLIs in Rust with clap](https://thorsten-hans.com/build-clis-in-rust-with-clap/) · 9 days ago
+- [How to Add Structured Logging in Rust](https://thorsten-hans.com/rust-add-structured-logging-with-tracing/) · 12 days ago
+- [Rust: Convert a String to a Number (parse, i32, u32, f64)](https://thorsten-hans.com/rust-convert-a-string-to-a-number/) · 15 days ago
+- [How to Compile Rust to WebAssembly and Run It with Wasmtime](https://thorsten-hans.com/rust-compile-to-webassembly-and-run-it-with-wasmtime/) · 19 days ago
+- [Akamai Functions Is GA - Deploy a Spin 4 App with spin aka](https://thorsten-hans.com/akamai-functions-spin-4-spin-aka-deploy/) · 23 days ago
+- [Cargo Dependency Cooldowns in Rust 1.100: Setup Guide](https://thorsten-hans.com/cargo-dependency-cooldowns-in-rust-1-100/) · 26 days ago
 - [How to Allow Network Access in Wasmtime (WASI Sockets)](https://thorsten-hans.com/allow-network-access-in-wasmtime/) · 1 month ago
 - [How to Read Secrets from OpenBao or Vault in a Rust Wasm App](https://thorsten-hans.com/read-secrets-from-openbao-or-vault-in-a-rust-wasm-app/) · 1 month ago
 
@@ -42,4 +42,4 @@ If my posts or open source work help you, consider sponsoring. It keeps the cont
 
 [![Sponsor Thorsten](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/thorstenhans)
 
-<sub>Last updated: Wed, 16 Dec 2026</sub>
+<sub>Last updated: Thu, 17 Dec 2026</sub>
