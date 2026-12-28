@@ -12,16 +12,16 @@ Get it on [Amazon](https://www.amazon.com/dp/B0HNSDWXHT) (paperback and Kindle) 
 
 ## ✍️ Latest from [my blog](https://thorsten-hans.com)
 
-- [5 Claude Code Hooks Every Developer Should Use](https://thorsten-hans.com/claude-code-hooks-examples/) · 4 days ago
-- [My Human-Crafted, AI-Assisted Writing Workflow](https://thorsten-hans.com/my-human-crafted-ai-assisted-writing-workflow/) · 8 days ago
-- [6 Steps to Agent Observability With OpenTelemetry in Rust](https://thorsten-hans.com/agent-observability-with-opentelemetry-in-rust/) · 9 days ago
-- [Go Bans AI Co-Authors. Should Your Open Source Project?](https://thorsten-hans.com/go-bans-ai-co-authors/) · 9 days ago
-- [We're All Holding MCP Wrong: Two Tools Beat 200 (in Rust)](https://thorsten-hans.com/mcp-search-and-execute-in-rust/) · 11 days ago
-- [Putting a Spin Gateway in Front of NVIDIA NIM](https://thorsten-hans.com/spin-gateway-in-front-of-nvidia-nim/) · 17 days ago
-- [How to Build CLIs in Rust with clap](https://thorsten-hans.com/build-clis-in-rust-with-clap/) · 19 days ago
-- [How to Add Structured Logging in Rust](https://thorsten-hans.com/rust-add-structured-logging-with-tracing/) · 22 days ago
-- [Rust: Convert a String to a Number (parse, i32, u32, f64)](https://thorsten-hans.com/rust-convert-a-string-to-a-number/) · 25 days ago
-- [How to Compile Rust to WebAssembly and Run It with Wasmtime](https://thorsten-hans.com/rust-compile-to-webassembly-and-run-it-with-wasmtime/) · 29 days ago
+- [5 Claude Code Hooks Every Developer Should Use](https://thorsten-hans.com/claude-code-hooks-examples/) · 5 days ago
+- [My Human-Crafted, AI-Assisted Writing Workflow](https://thorsten-hans.com/my-human-crafted-ai-assisted-writing-workflow/) · 9 days ago
+- [6 Steps to Agent Observability With OpenTelemetry in Rust](https://thorsten-hans.com/agent-observability-with-opentelemetry-in-rust/) · 10 days ago
+- [Go Bans AI Co-Authors. Should Your Open Source Project?](https://thorsten-hans.com/go-bans-ai-co-authors/) · 10 days ago
+- [We're All Holding MCP Wrong: Two Tools Beat 200 (in Rust)](https://thorsten-hans.com/mcp-search-and-execute-in-rust/) · 12 days ago
+- [Putting a Spin Gateway in Front of NVIDIA NIM](https://thorsten-hans.com/spin-gateway-in-front-of-nvidia-nim/) · 18 days ago
+- [How to Build CLIs in Rust with clap](https://thorsten-hans.com/build-clis-in-rust-with-clap/) · 20 days ago
+- [How to Add Structured Logging in Rust](https://thorsten-hans.com/rust-add-structured-logging-with-tracing/) · 23 days ago
+- [Rust: Convert a String to a Number (parse, i32, u32, f64)](https://thorsten-hans.com/rust-convert-a-string-to-a-number/) · 26 days ago
+- [How to Compile Rust to WebAssembly and Run It with Wasmtime](https://thorsten-hans.com/rust-compile-to-webassembly-and-run-it-with-wasmtime/) · 30 days ago
 
 More on [thorsten-hans.com](https://thorsten-hans.com) · [RSS](https://thorsten-hans.com/index.xml) · [YouTube](https://www.youtube.com/c/thorstenhans)
 
@@ -42,4 +42,4 @@ If my posts or open source work help you, consider sponsoring. It keeps the cont
 
 [![Sponsor Thorsten](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/thorstenhans)
 
-<sub>Last updated: Sun, 27 Dec 2026</sub>
+<sub>Last updated: Mon, 28 Dec 2026</sub>
